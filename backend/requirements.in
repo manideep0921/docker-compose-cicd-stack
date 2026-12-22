@@ -4,7 +4,7 @@
 #
 #    pip-compile --generate-hashes --output-file=requirements.lock --strip-extras requirements.in
 #
-asgiref==3.13.0 \
+asgiref==3.14.0 \
     --hash=sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4 \
     --hash=sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d
     # via django
